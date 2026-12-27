@@ -1,5 +1,5 @@
 {
-  "name": "com.PayPei.FadeScript",
+  "name": "com.paypei.fadescript",
   "version": "0.1.0",
   "displayName": "FadeScript",
   "description": "シーンを切り替える際にフェードインとフェードアウトを行う",
